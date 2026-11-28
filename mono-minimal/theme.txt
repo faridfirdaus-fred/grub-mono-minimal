@@ -1,0 +1,85 @@
+# Mono Minimal — Full-Screen Black & White GRUB2 Theme
+# Designed for Fedora + Windows Dual Boot (responsive full-screen layout)
+
+title-text: ""
+desktop-color: "#000000"
+
+terminal-font: "Geist Mono Regular 14"
+terminal-box: "terminal_box_*.png"
+terminal-left: "3%"
+terminal-top: "5%"
+terminal-width: "94%"
+terminal-height: "90%"
+terminal-border: "0"
+
+# --- Main Title (Top-Left) ---
++ label {
+    left = 48
+    top = 48
+    width = 100%-360
+    height = 38
+    align = "left"
+    font = "Geist SemiBold Regular 28"
+    color = "#FFFFFF"
+    text = "Select Operating System"
+}
+
+# --- Auto-Boot Countdown (Top-Right, seconds only) ---
++ label {
+    id = "__timeout__"
+    left = 100%-348
+    top = 61
+    width = 300
+    height = 24
+    align = "right"
+    font = "Geist Mono Regular 14"
+    color = "#A8A8A8"
+    text = "AUTO-BOOT IN %ds"
+}
+
+# --- Top Hairline Divider (Full Width) ---
++ image {
+    left = 48
+    top = 102
+    width = 100%-96
+    height = 1
+    file = "divider_line.png"
+}
+
+# --- Boot Menu (Full Width & Height so all options stay visible) ---
++ boot_menu {
+    left = 48
+    top = 124
+    width = 100%-96
+    height = 100%-196
+
+    item_font = "Geist Regular Regular 18"
+    item_color = "#8A8A8A"
+    selected_item_font = "Geist Medium Regular 18"
+    selected_item_color = "#000000"
+
+    icon_width = 28
+    icon_height = 28
+    item_icon_space = 16
+    item_height = 52
+    item_padding = 8
+    item_spacing = 6
+
+    selected_item_pixmap_style = "select_*.png"
+
+    scrollbar = true
+    scrollbar_width = 3
+    scrollbar_thumb = "scrollbar_thumb_*.png"
+}
+
+# --- Bottom Key Hints ---
++ label {
+    left = 48
+    top = 100%-52
+    width = 100%-96
+    height = 22
+    align = "left"
+    font = "Geist Mono Regular 13"
+    color = "#7D7D7D"
+    text = "[↑↓] SELECT     [ENTER] BOOT     [E] EDIT     [C] CONSOLE"
+}
